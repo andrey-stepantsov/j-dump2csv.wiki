@@ -1,4 +1,4 @@
-The samples used in this article is supplied with the distribution, inside the `$HOME/opt/j-dump2csv-x.x.x/samples` folder.  
+The sample used in this article is supplied with the distribution, inside the `$HOME/opt/j-dump2csv-x.x.x/samples` folder.  
 
 ```sh
 $ j-dump2csv <testjoin.conf
